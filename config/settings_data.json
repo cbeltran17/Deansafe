@@ -118,6 +118,11 @@
         "type": "shopify://apps/boost-ai-search-filter/blocks/instant-search-app-embedded/7fc998ae-a150-4367-bab8-505d8a4503f7",
         "disabled": false,
         "settings": {}
+      },
+      "10511528934874838373": {
+        "type": "shopify://apps/rep-ai-ai-sales-support/blocks/chat-embed/732ae1ba-1247-4e6b-87c9-e0cacafee2a5",
+        "disabled": false,
+        "settings": {}
       }
     }
   },
