@@ -42,6 +42,23 @@
         "bottom_spacing": 32
       }
     },
+    "17979597822e918574": {
+      "type": "apps",
+      "blocks": {
+        "rep_ai_ai_sales_support_storefront_faq_RJHq48": {
+          "type": "shopify://apps/rep-ai-ai-sales-support/blocks/storefront-faq/732ae1ba-1247-4e6b-87c9-e0cacafee2a5",
+          "settings": {
+            "heading": "",
+            "show_everywhere": false,
+            "open_first": false
+          }
+        }
+      },
+      "block_order": [
+        "rep_ai_ai_sales_support_storefront_faq_RJHq48"
+      ],
+      "settings": {}
+    },
     "video_MCJJQQ": {
       "type": "video",
       "blocks": {
@@ -888,6 +905,7 @@
   },
   "order": [
     "rich_text_fe7CkU",
+    "17979597822e918574",
     "video_MCJJQQ",
     "rich_text_HdLRgq",
     "rich_text_eyfyKg",
