@@ -473,7 +473,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/American-Security_9b4bb4f3-dbf7-45d3-b27a-449931527634.png",
+            "image": "shopify://shop_images/Amsec_top_brands_logo_d37cc2ea-70b9-4194-85ea-4ea25c264226.webp",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -488,7 +488,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/fort-knox_17f2d80c-f062-47e4-84b9-d538d03ba140.png",
+            "image": "shopify://shop_images/FTKnox_top_brands_logo_f519a1eb-e67f-4c20-afe6-5c69634a0cd1.webp",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -504,7 +504,7 @@
           "name": "t:blocks._column.name",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Browning.png",
+            "image": "shopify://shop_images/Browning_top_brands_logo_faf07546-2335-4a7b-8451-4398a35a93b0.webp",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -519,7 +519,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Stealth-Safes.png",
+            "image": "shopify://shop_images/Stealth_top_brands_logo_2f7206bc-e929-4157-9fb1-ed07309b4b84.webp",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -534,7 +534,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/liberty_3eaec777-4cce-4d54-86ed-4f87d24f71fa.png",
+            "image": "shopify://shop_images/Liberty_top_brands_logo_bb9f2632-b2f1-4dee-b11e-673336653251.webp",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -550,7 +550,7 @@
           "name": "t:blocks._column.name",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/hollon_acf9c7a3-e77a-4d62-babe-22a6b8eae24a.png",
+            "image": "shopify://shop_images/Hollon_top_brands_logo_854f9d29-9fd4-424b-87cb-4f2c16d387c7.webp",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
