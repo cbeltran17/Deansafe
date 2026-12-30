@@ -16,9 +16,10 @@
           "type": "_slide",
           "settings": {
             "type": "image",
-            "image": "shopify://shop_images/banner.png",
+            "image": "shopify://shop_images/Untitled_design_91688afc-073b-4d28-b9f6-bb2f921be68e.webp",
+            "image_mobile": "shopify://shop_images/Untitled_design_91688afc-073b-4d28-b9f6-bb2f921be68e.webp",
             "content_position": "bottom-left",
-            "content_position_mobile": "",
+            "content_position_mobile": "bottom-left",
             "text_color": "#ffffff",
             "heading_color": "",
             "overlay_color": "#000000",
@@ -58,7 +59,7 @@
                 "button_pKMAMK": {
                   "type": "button",
                   "settings": {
-                    "size": "md",
+                    "size": "sm",
                     "variant": "outline",
                     "label": "Shop Gun Safes",
                     "url": "",
@@ -101,8 +102,8 @@
       "name": "t:sections.slideshow.name",
       "settings": {
         "full_width": false,
-        "media_size": "original",
-        "height": 640,
+        "media_size": "custom_height",
+        "height": 620,
         "autoplay": false,
         "autoplay_interval": 5,
         "background_color": "",
