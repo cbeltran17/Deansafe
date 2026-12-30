@@ -473,7 +473,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Amsec_top_brands_logo_d37cc2ea-70b9-4194-85ea-4ea25c264226.webp",
+            "image": "shopify://shop_images/Amsec_Top_Brands_Logo.png",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -488,7 +488,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/FTKnox_top_brands_logo_f519a1eb-e67f-4c20-afe6-5c69634a0cd1.webp",
+            "image": "shopify://shop_images/FTKnox_Top_Brands_Logo.png",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -504,7 +504,7 @@
           "name": "t:blocks._column.name",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Browning_top_brands_logo_faf07546-2335-4a7b-8451-4398a35a93b0.webp",
+            "image": "shopify://shop_images/Browning_Top_Brands_Logo.png",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -519,7 +519,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Stealth_top_brands_logo_2f7206bc-e929-4157-9fb1-ed07309b4b84.webp",
+            "image": "shopify://shop_images/Stealth_Top_Brands_Logo.png",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -534,7 +534,7 @@
           "type": "_column",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Liberty_top_brands_logo_bb9f2632-b2f1-4dee-b11e-673336653251.webp",
+            "image": "shopify://shop_images/Liberty_Top_Brands_Logo.png",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -550,7 +550,7 @@
           "name": "t:blocks._column.name",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/Hollon_top_brands_logo_854f9d29-9fd4-424b-87cb-4f2c16d387c7.webp",
+            "image": "shopify://shop_images/Hollon_Top_Brands_Logo.png",
             "video_autoplay": false,
             "heading_size": "h4",
             "heading": "",
@@ -625,7 +625,8 @@
         "image_with_text_slide_Ch9V84": {
           "type": "_image_with_text_slide",
           "settings": {
-            "image": "shopify://shop_images/safes.png",
+            "image": "shopify://shop_images/Home_Page_Burglary_Safe_DeVault_image.png",
+            "image_mobile": "shopify://shop_images/Home_Page_Burglary_Safe_DeVault_image.png",
             "background_color": "#f4f4f4",
             "text_color": ""
           },
@@ -761,7 +762,7 @@
       "settings": {
         "full_width": false,
         "image_position": "right",
-        "image_size": "1/1",
+        "image_size": "",
         "autoplay": false,
         "autoplay_interval": 5,
         "enable_custom_spacing": true,
@@ -934,9 +935,9 @@
         "gap": false,
         "image_width": 100,
         "image_position": "right",
-        "image_size": "",
+        "image_size": "3/2",
         "image_height": 480,
-        "image_size_mobile": "same",
+        "image_size_mobile": "1/1",
         "image_height_mobile": 480,
         "background_color": "",
         "text_color": "",
@@ -995,7 +996,7 @@
           "type": "_collection_list_item",
           "settings": {
             "collection": "100-minute-fire-rated-safes",
-            "image": "shopify://shop_images/safes.png",
+            "image": "shopify://shop_images/Dean_Safe_Web_Launch_Banner_mobile_Jan_2026.png",
             "style": "overlay",
             "title": "New Arrivals",
             "description": ""
